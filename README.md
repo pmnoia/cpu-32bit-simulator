@@ -31,12 +31,23 @@ Follow these instructions to run the simulator on your local machine.
 
 ### Prerequisites
 
-- [Python 3.x](https://www.python.org/downloads/) installed. No external libraries or dependencies are required.
+- [Python 3](https://www.python.org/downloads/) installed. No external libraries or dependencies are required.
 
 ### Installation & Execution
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/cpu-32bit-simulator.git](https://github.com/your-username/cpu-32bit-simulator.git)
+   git clone https://github.com/pmnoia/cpu-32bit-simulator.git
    ```
+2. **Navigate to the project directory\*:**
+
+   ```bash
+   cd cpu-32bit-simulator
+   ```
+
+3. **Run:**
+   ```bash
+   python3 cpu_simulator.py
+   ```
+
 # cpu-32bit-simulator
